@@ -1,0 +1,18 @@
+{
+  "color": "#334155",
+  "accent": "#fbbf24",
+  "out": "icons",
+  "alt": "MatrixFables icon: a two-by-two grid of squares between square brackets, with the top-right square in yellow",
+  "symbol": [
+    { "rect": [0.14, 0.17, 0.05, 0.66], "fill": "paper" },
+    { "rect": [0.14, 0.17, 0.12, 0.05], "fill": "paper" },
+    { "rect": [0.14, 0.78, 0.12, 0.05], "fill": "paper" },
+    { "rect": [0.81, 0.17, 0.05, 0.66], "fill": "paper" },
+    { "rect": [0.74, 0.17, 0.12, 0.05], "fill": "paper" },
+    { "rect": [0.74, 0.78, 0.12, 0.05], "fill": "paper" },
+    { "rect": [0.29, 0.29, 0.19, 0.19], "fill": "paper" },
+    { "rect": [0.52, 0.29, 0.19, 0.19], "fill": "accent" },
+    { "rect": [0.29, 0.52, 0.19, 0.19], "fill": "paper" },
+    { "rect": [0.52, 0.52, 0.19, 0.19], "fill": "paper" }
+  ]
+}

@@ -1,0 +1,51 @@
+/* MatrixFables: the styles this game adds to FablesCore. */
+
+.mx-given { display: flex; flex-wrap: wrap; gap: 10px 22px; align-items: center; margin: 0 0 12px; }
+.mx-named { display: inline-flex; align-items: center; gap: 8px; }
+.mx-name { font: italic 600 1.05rem/1 Georgia, 'Times New Roman', serif; }
+
+/* A matrix: a small grid between brackets drawn with borders. */
+.mx-grid {
+  display: inline-grid;
+  gap: 2px 12px;
+  padding: 4px 8px;
+  border-left: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  border-radius: 4px;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.mx-grid span { min-width: 1.4em; }
+
+.mx-prompt { margin: 0 0 12px; font-size: 1.05rem; line-height: 1.55; }
+
+.mx-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.mx-option {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 10px;
+  align-items: center;
+  width: 100%;
+  min-height: 3em;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.mx-letter { font: 700 0.85rem/1.6 system-ui, sans-serif; color: var(--muted); align-self: start; }
+.mx-text { font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.mx-option .mx-grid { justify-self: start; }
+.mx-option:hover:not(:disabled) { border-color: var(--accent); }
+.mx-option:disabled { cursor: default; }
+.mx-option.tried { opacity: 0.6; }
+.mx-option.tried .mx-text, .mx-option.tried .mx-grid { text-decoration: line-through; }
+.mx-option.is-answer { border: 2px solid var(--good); background: var(--good-soft); opacity: 1; }
+.mx-option.is-answer .mx-text, .mx-option.is-answer .mx-grid { text-decoration: none; }
+
+@media (max-width: 480px) {
+  .mx-options { grid-template-columns: 1fr; }
+}
