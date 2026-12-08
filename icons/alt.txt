@@ -1,0 +1,1 @@
+MatrixFables icon: a two-by-two grid of squares between square brackets, with the top-right square in yellow
