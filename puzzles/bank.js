@@ -3,192 +3,10 @@ window.MATRIXFABLES_BANK = {
  "game": "MatrixFables",
  "seed": "matrixfables-v1",
  "generator": "build-bank.js v1",
- "firstDay": "2026-12-21",
+ "firstDay": "2026-12-10",
  "daily": [
   {
    "id": "mx-d-0001",
-   "template": "prod-mat-vec",
-   "concept": "products",
-   "level": 1,
-   "title": "Matrix times vector",
-   "prompt": "What is Av?",
-   "choices": [
-    "(0, 6)",
-    "(0, 7)",
-    "(−3, 6)",
-    "(0, 0)"
-   ],
-   "answer": 1,
-   "explanation": "Each entry is a row of A times v: 0·(−1) + 0·3 = 0 and (−1)·(−1) + 2·3 = 7. (0, 6): used only the diagonal entries. (−3, 6): went down the columns instead of across the rows. (0, 0): returned the first row.",
-   "moral": "Matrix times vector: each row against the vector.",
-   "matrices": [
-    {
-     "name": "A",
-     "rows": [
-      [
-       "0",
-       "0"
-      ],
-      [
-       "−1",
-       "2"
-      ]
-     ]
-    },
-    {
-     "name": "v",
-     "rows": [
-      [
-       "−1"
-      ],
-      [
-       "3"
-      ]
-     ]
-    }
-   ],
-   "difficultyInputs": {
-    "level": 1,
-    "steps": 1,
-    "size": 2
-   },
-   "difficulty": 2.9,
-   "seed": "matrixfables-v1:w0-0:0",
-   "capstone": false,
-   "date": "2026-12-21",
-   "serial": 1,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "mx-d-0002",
-   "template": "det-2x2",
-   "concept": "determinants",
-   "level": 1,
-   "title": "A 2 × 2 determinant",
-   "prompt": "What is det A?",
-   "choices": [
-    "−22",
-    "22",
-    "−10",
-    "2"
-   ],
-   "answer": 0,
-   "explanation": "ad − bc = 5·(−2) − 6·2 = −22. 22: subtracted the wrong way: bc − ad. −10: took only ad. 2: added ad + bc.",
-   "moral": "det [a b; c d] = ad − bc: the main diagonal minus the other one.",
-   "matrices": [
-    {
-     "name": "A",
-     "rows": [
-      [
-       "5",
-       "6"
-      ],
-      [
-       "2",
-       "−2"
-      ]
-     ]
-    }
-   ],
-   "difficultyInputs": {
-    "level": 1,
-    "steps": 1,
-    "size": 2
-   },
-   "difficulty": 2.9,
-   "seed": "matrixfables-v1:w0-1:0",
-   "capstone": false,
-   "date": "2026-12-22",
-   "serial": 2,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "mx-d-0003",
-   "template": "inv-diagonal",
-   "concept": "inverses",
-   "level": 2,
-   "title": "Inverse of a diagonal matrix",
-   "prompt": "What is A⁻¹?",
-   "choices": [
-    "[1/4, 0; 0, 1/2]",
-    "[4, 0; 0, 2]",
-    "[1/2, 0; 0, 1/4]",
-    "[−2, 0; 0, −4]"
-   ],
-   "answer": 2,
-   "explanation": "A diagonal matrix inverts entry by entry: each diagonal entry becomes its reciprocal. Check: the product is the identity. [1/4, 0; 0, 1/2]: took reciprocals but put them in the wrong places. [4, 0; 0, 2]: reversed the diagonal entries. [−2, 0; 0, −4]: negated, which is the additive inverse.",
-   "moral": "Inverse means \"undo\": AA⁻¹ = I.",
-   "matrices": [
-    {
-     "name": "A",
-     "rows": [
-      [
-       "2",
-       "0"
-      ],
-      [
-       "0",
-       "4"
-      ]
-     ]
-    }
-   ],
-   "grids": [
-    [
-     [
-      "1/4",
-      "0"
-     ],
-     [
-      "0",
-      "1/2"
-     ]
-    ],
-    [
-     [
-      "4",
-      "0"
-     ],
-     [
-      "0",
-      "2"
-     ]
-    ],
-    [
-     [
-      "1/2",
-      "0"
-     ],
-     [
-      "0",
-      "1/4"
-     ]
-    ],
-    [
-     [
-      "−2",
-      "0"
-     ],
-     [
-      "0",
-      "−4"
-     ]
-    ]
-   ],
-   "difficultyInputs": {
-    "level": 2,
-    "steps": 1,
-    "size": 2
-   },
-   "difficulty": 4.9,
-   "seed": "matrixfables-v1:w0-3:0",
-   "capstone": false,
-   "date": "2026-12-23",
-   "serial": 3,
-   "puzzleVersion": 1
-  },
-  {
-   "id": "mx-d-0004",
    "template": "rank-3x3",
    "concept": "rank",
    "level": 2,
@@ -233,12 +51,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 5.6,
    "seed": "matrixfables-v1:w0-2:0",
    "capstone": false,
-   "date": "2026-12-24",
-   "serial": 4,
+   "date": "2026-12-10",
+   "serial": 1,
    "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0005",
+   "id": "mx-d-0002",
    "template": "sys-param",
    "concept": "systems",
    "level": 3,
@@ -261,12 +79,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "matrixfables-v1:w0-4:0",
    "capstone": false,
-   "date": "2026-12-25",
-   "serial": 5,
-   "puzzleVersion": 1
+   "date": "2026-12-11",
+   "serial": 2,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0006",
+   "id": "mx-d-0003",
    "template": "eig-2x2",
    "concept": "eigen",
    "level": 3,
@@ -304,12 +122,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "matrixfables-v1:w0-5:1",
    "capstone": false,
-   "date": "2026-12-26",
-   "serial": 6,
-   "puzzleVersion": 1
+   "date": "2026-12-12",
+   "serial": 3,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0007",
+   "id": "mx-d-0004",
    "template": "cap-det-combo",
    "concept": "mixed",
    "level": "capstone",
@@ -332,12 +150,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 9.9,
    "seed": "matrixfables-v1:w0-cap:0",
    "capstone": true,
-   "date": "2026-12-27",
-   "serial": 7,
-   "puzzleVersion": 1
+   "date": "2026-12-13",
+   "serial": 4,
+   "puzzleVersion": 3
   },
   {
-   "id": "mx-d-0008",
+   "id": "mx-d-0005",
    "template": "prod-entry",
    "concept": "products",
    "level": 1,
@@ -388,12 +206,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 2.9,
    "seed": "matrixfables-v1:w1-0:0",
    "capstone": false,
-   "date": "2026-12-28",
-   "serial": 8,
-   "puzzleVersion": 1
+   "date": "2026-12-14",
+   "serial": 5,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0009",
+   "id": "mx-d-0006",
    "template": "det-singular",
    "concept": "determinants",
    "level": 1,
@@ -458,12 +276,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 3.4,
    "seed": "matrixfables-v1:w1-1:0",
    "capstone": false,
-   "date": "2026-12-29",
-   "serial": 9,
-   "puzzleVersion": 1
+   "date": "2026-12-15",
+   "serial": 6,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0010",
+   "id": "mx-d-0007",
    "template": "inv-solve",
    "concept": "inverses",
    "level": 2,
@@ -525,12 +343,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 5.4,
    "seed": "matrixfables-v1:w1-3:0",
    "capstone": false,
-   "date": "2026-12-30",
-   "serial": 10,
-   "puzzleVersion": 1
+   "date": "2026-12-16",
+   "serial": 7,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0011",
+   "id": "mx-d-0008",
    "template": "rank-nullity",
    "concept": "rank",
    "level": 2,
@@ -553,12 +371,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 6.2,
    "seed": "matrixfables-v1:w1-2:0",
    "capstone": false,
-   "date": "2026-12-31",
-   "serial": 11,
+   "date": "2026-12-17",
+   "serial": 8,
    "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0012",
+   "id": "mx-d-0009",
    "template": "eig-transform",
    "concept": "eigen",
    "level": 3,
@@ -581,12 +399,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.4,
    "seed": "matrixfables-v1:w1-4:0",
    "capstone": false,
-   "date": "2027-01-01",
-   "serial": 12,
-   "puzzleVersion": 1
+   "date": "2026-12-18",
+   "serial": 9,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0013",
+   "id": "mx-d-0010",
    "template": "tr-compose",
    "concept": "transformations",
    "level": 3,
@@ -651,12 +469,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "matrixfables-v1:w1-5:0",
    "capstone": false,
-   "date": "2027-01-02",
-   "serial": 13,
-   "puzzleVersion": 1
+   "date": "2026-12-19",
+   "serial": 10,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0014",
+   "id": "mx-d-0011",
    "template": "cap-shift-inverse",
    "concept": "mixed",
    "level": "capstone",
@@ -679,12 +497,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 9.9,
    "seed": "matrixfables-v1:w1-cap:1",
    "capstone": true,
-   "date": "2027-01-03",
-   "serial": 14,
+   "date": "2026-12-20",
+   "serial": 11,
    "puzzleVersion": 3
   },
   {
-   "id": "mx-d-0015",
+   "id": "mx-d-0012",
    "template": "prod-shape",
    "concept": "products",
    "level": 1,
@@ -707,12 +525,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 2.9,
    "seed": "matrixfables-v1:w2-0:0",
    "capstone": false,
-   "date": "2027-01-04",
-   "serial": 15,
-   "puzzleVersion": 1
+   "date": "2026-12-21",
+   "serial": 12,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0016",
+   "id": "mx-d-0013",
    "template": "rank-2x2",
    "concept": "rank",
    "level": 1,
@@ -750,12 +568,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 2.9,
    "seed": "matrixfables-v1:w2-1:0",
    "capstone": false,
-   "date": "2027-01-05",
-   "serial": 16,
-   "puzzleVersion": 1
+   "date": "2026-12-22",
+   "serial": 13,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0017",
+   "id": "mx-d-0014",
    "template": "det-triangular",
    "concept": "determinants",
    "level": 2,
@@ -800,12 +618,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 5.1,
    "seed": "matrixfables-v1:w2-2:0",
    "capstone": false,
-   "date": "2027-01-06",
-   "serial": 17,
-   "puzzleVersion": 1
+   "date": "2026-12-23",
+   "serial": 14,
+   "puzzleVersion": 4
   },
   {
-   "id": "mx-d-0018",
+   "id": "mx-d-0015",
    "template": "sys-solve",
    "concept": "systems",
    "level": 2,
@@ -828,12 +646,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 5.4,
    "seed": "matrixfables-v1:w2-3:2",
    "capstone": false,
-   "date": "2027-01-07",
-   "serial": 18,
-   "puzzleVersion": 1
+   "date": "2026-12-24",
+   "serial": 15,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0019",
+   "id": "mx-d-0016",
    "template": "inv-2x2",
    "concept": "inverses",
    "level": 3,
@@ -913,12 +731,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "matrixfables-v1:w2-4:0",
    "capstone": false,
-   "date": "2027-01-08",
-   "serial": 19,
-   "puzzleVersion": 1
+   "date": "2026-12-25",
+   "serial": 16,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0020",
+   "id": "mx-d-0017",
    "template": "prod-square",
    "concept": "products",
    "level": 3,
@@ -1011,12 +829,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "matrixfables-v1:w2-5:0",
    "capstone": false,
-   "date": "2027-01-09",
-   "serial": 20,
-   "puzzleVersion": 1
+   "date": "2026-12-26",
+   "serial": 17,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0021",
+   "id": "mx-d-0018",
    "template": "cap-area-compose",
    "concept": "mixed",
    "level": "capstone",
@@ -1067,12 +885,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 9.9,
    "seed": "matrixfables-v1:w2-cap:1",
    "capstone": true,
-   "date": "2027-01-10",
-   "serial": 21,
-   "puzzleVersion": 1
+   "date": "2026-12-27",
+   "serial": 18,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0022",
+   "id": "mx-d-0019",
    "template": "inv-scalar",
    "concept": "inverses",
    "level": 1,
@@ -1152,12 +970,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 2.9,
    "seed": "matrixfables-v1:w3-0:0",
    "capstone": false,
-   "date": "2027-01-11",
-   "serial": 22,
-   "puzzleVersion": 1
+   "date": "2026-12-28",
+   "serial": 19,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0023",
+   "id": "mx-d-0020",
    "template": "sys-count",
    "concept": "systems",
    "level": 1,
@@ -1180,12 +998,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 3.4,
    "seed": "matrixfables-v1:w3-1:0",
    "capstone": false,
-   "date": "2027-01-12",
-   "serial": 23,
-   "puzzleVersion": 1
+   "date": "2026-12-29",
+   "serial": 20,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0024",
+   "id": "mx-d-0021",
    "template": "det-product",
    "concept": "determinants",
    "level": 2,
@@ -1208,12 +1026,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 5.1,
    "seed": "matrixfables-v1:w3-3:0",
    "capstone": false,
-   "date": "2027-01-13",
-   "serial": 24,
-   "puzzleVersion": 1
+   "date": "2026-12-30",
+   "serial": 21,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0025",
+   "id": "mx-d-0022",
    "template": "prod-ab-ba",
    "concept": "products",
    "level": 2,
@@ -1306,12 +1124,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 5.4,
    "seed": "matrixfables-v1:w3-2:0",
    "capstone": false,
-   "date": "2027-01-14",
-   "serial": 25,
-   "puzzleVersion": 1
+   "date": "2026-12-31",
+   "serial": 22,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0026",
+   "id": "mx-d-0023",
    "template": "det-scale",
    "concept": "determinants",
    "level": 3,
@@ -1334,12 +1152,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.6,
    "seed": "matrixfables-v1:w3-5:0",
    "capstone": false,
-   "date": "2027-01-15",
-   "serial": 26,
-   "puzzleVersion": 1
+   "date": "2027-01-01",
+   "serial": 23,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0027",
+   "id": "mx-d-0024",
    "template": "rank-wide",
    "concept": "rank",
    "level": 3,
@@ -1381,12 +1199,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 8.3,
    "seed": "matrixfables-v1:w3-4:22",
    "capstone": false,
-   "date": "2027-01-16",
-   "serial": 27,
-   "puzzleVersion": 1
+   "date": "2027-01-02",
+   "serial": 24,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0028",
+   "id": "mx-d-0025",
    "template": "cap-free-vars",
    "concept": "mixed",
    "level": "capstone",
@@ -1431,12 +1249,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 10.6,
    "seed": "matrixfables-v1:w3-cap:0",
    "capstone": true,
-   "date": "2027-01-17",
-   "serial": 28,
+   "date": "2027-01-03",
+   "serial": 25,
    "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0029",
+   "id": "mx-d-0026",
    "template": "tr-column",
    "concept": "transformations",
    "level": 1,
@@ -1474,12 +1292,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 2.9,
    "seed": "matrixfables-v1:w4-1:0",
    "capstone": false,
-   "date": "2027-01-18",
-   "serial": 29,
-   "puzzleVersion": 1
+   "date": "2027-01-04",
+   "serial": 26,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0030",
+   "id": "mx-d-0027",
    "template": "eig-vector",
    "concept": "eigen",
    "level": 1,
@@ -1528,12 +1346,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 3.4,
    "seed": "matrixfables-v1:w4-0:3",
    "capstone": false,
-   "date": "2027-01-19",
-   "serial": 30,
-   "puzzleVersion": 1
+   "date": "2027-01-05",
+   "serial": 27,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0031",
+   "id": "mx-d-0028",
    "template": "prod-transpose",
    "concept": "products",
    "level": 2,
@@ -1626,12 +1444,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 5.4,
    "seed": "matrixfables-v1:w4-2:0",
    "capstone": false,
-   "date": "2027-01-20",
-   "serial": 31,
-   "puzzleVersion": 1
+   "date": "2027-01-06",
+   "serial": 28,
+   "puzzleVersion": 3
   },
   {
-   "id": "mx-d-0032",
+   "id": "mx-d-0029",
    "template": "sys-three",
    "concept": "systems",
    "level": 2,
@@ -1654,12 +1472,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 6.1,
    "seed": "matrixfables-v1:w4-3:0",
    "capstone": false,
-   "date": "2027-01-21",
-   "serial": 32,
-   "puzzleVersion": 1
+   "date": "2027-01-07",
+   "serial": 29,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0033",
+   "id": "mx-d-0030",
    "template": "inv-product",
    "concept": "inverses",
    "level": 3,
@@ -1752,12 +1570,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "matrixfables-v1:w4-5:1",
    "capstone": false,
-   "date": "2027-01-22",
-   "serial": 33,
-   "puzzleVersion": 1
+   "date": "2027-01-08",
+   "serial": 30,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0034",
+   "id": "mx-d-0031",
    "template": "det-3x3",
    "concept": "determinants",
    "level": 3,
@@ -1802,12 +1620,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 8.1,
    "seed": "matrixfables-v1:w4-4:0",
    "capstone": false,
-   "date": "2027-01-23",
-   "serial": 34,
-   "puzzleVersion": 1
+   "date": "2027-01-09",
+   "serial": 31,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0035",
+   "id": "mx-d-0032",
    "template": "cap-trace-det",
    "concept": "mixed",
    "level": "capstone",
@@ -1830,12 +1648,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 9.9,
    "seed": "matrixfables-v1:w4-cap:0",
    "capstone": true,
-   "date": "2027-01-24",
-   "serial": 35,
-   "puzzleVersion": 1
+   "date": "2027-01-10",
+   "serial": 32,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0036",
+   "id": "mx-d-0033",
    "template": "tr-recognize",
    "concept": "transformations",
    "level": 1,
@@ -1900,12 +1718,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 2.9,
    "seed": "matrixfables-v1:w5-0:0",
    "capstone": false,
-   "date": "2027-01-25",
-   "serial": 36,
-   "puzzleVersion": 1
+   "date": "2027-01-11",
+   "serial": 33,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0037",
+   "id": "mx-d-0034",
    "template": "prod-mat-vec",
    "concept": "products",
    "level": 1,
@@ -1954,12 +1772,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 2.9,
    "seed": "matrixfables-v1:w5-1:0",
    "capstone": false,
-   "date": "2027-01-26",
-   "serial": 37,
-   "puzzleVersion": 1
+   "date": "2027-01-12",
+   "serial": 34,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0038",
+   "id": "mx-d-0035",
    "template": "eig-triangular",
    "concept": "eigen",
    "level": 2,
@@ -1997,12 +1815,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 4.9,
    "seed": "matrixfables-v1:w5-2:0",
    "capstone": false,
-   "date": "2027-01-27",
-   "serial": 38,
-   "puzzleVersion": 1
+   "date": "2027-01-13",
+   "serial": 35,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0039",
+   "id": "mx-d-0036",
    "template": "rank-3x3",
    "concept": "rank",
    "level": 2,
@@ -2047,12 +1865,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 5.6,
    "seed": "matrixfables-v1:w5-3:0",
    "capstone": false,
-   "date": "2027-01-28",
-   "serial": 39,
-   "puzzleVersion": 1
+   "date": "2027-01-14",
+   "serial": 36,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0040",
+   "id": "mx-d-0037",
    "template": "sys-param",
    "concept": "systems",
    "level": 3,
@@ -2075,12 +1893,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "matrixfables-v1:w5-4:0",
    "capstone": false,
-   "date": "2027-01-29",
-   "serial": 40,
-   "puzzleVersion": 1
+   "date": "2027-01-15",
+   "serial": 37,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0041",
+   "id": "mx-d-0038",
    "template": "eig-2x2",
    "concept": "eigen",
    "level": 3,
@@ -2118,12 +1936,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "matrixfables-v1:w5-5:0",
    "capstone": false,
-   "date": "2027-01-30",
-   "serial": 41,
-   "puzzleVersion": 1
+   "date": "2027-01-16",
+   "serial": 38,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0042",
+   "id": "mx-d-0039",
    "template": "cap-det-combo",
    "concept": "mixed",
    "level": "capstone",
@@ -2146,12 +1964,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 10.1,
    "seed": "matrixfables-v1:w5-cap:2",
    "capstone": true,
-   "date": "2027-01-31",
-   "serial": 42,
-   "puzzleVersion": 1
+   "date": "2027-01-17",
+   "serial": 39,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0043",
+   "id": "mx-d-0040",
    "template": "det-2x2",
    "concept": "determinants",
    "level": 1,
@@ -2189,12 +2007,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 2.9,
    "seed": "matrixfables-v1:w6-0:0",
    "capstone": false,
-   "date": "2027-02-01",
-   "serial": 43,
-   "puzzleVersion": 1
+   "date": "2027-01-18",
+   "serial": 40,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0044",
+   "id": "mx-d-0041",
    "template": "prod-entry",
    "concept": "products",
    "level": 1,
@@ -2245,12 +2063,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 2.9,
    "seed": "matrixfables-v1:w6-1:0",
    "capstone": false,
-   "date": "2027-02-02",
-   "serial": 44,
-   "puzzleVersion": 1
+   "date": "2027-01-19",
+   "serial": 41,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0045",
+   "id": "mx-d-0042",
    "template": "eig-det-trace",
    "concept": "eigen",
    "level": 2,
@@ -2273,12 +2091,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 4.9,
    "seed": "matrixfables-v1:w6-2:0",
    "capstone": false,
-   "date": "2027-02-03",
-   "serial": 45,
-   "puzzleVersion": 1
+   "date": "2027-01-20",
+   "serial": 42,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0046",
+   "id": "mx-d-0043",
    "template": "tr-area",
    "concept": "transformations",
    "level": 2,
@@ -2316,12 +2134,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 5.4,
    "seed": "matrixfables-v1:w6-3:0",
    "capstone": false,
-   "date": "2027-02-04",
-   "serial": 46,
-   "puzzleVersion": 1
+   "date": "2027-01-21",
+   "serial": 43,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0047",
+   "id": "mx-d-0044",
    "template": "eig-transform",
    "concept": "eigen",
    "level": 3,
@@ -2344,12 +2162,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.4,
    "seed": "matrixfables-v1:w6-4:0",
    "capstone": false,
-   "date": "2027-02-05",
-   "serial": 47,
-   "puzzleVersion": 1
+   "date": "2027-01-22",
+   "serial": 44,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0048",
+   "id": "mx-d-0045",
    "template": "tr-compose",
    "concept": "transformations",
    "level": 3,
@@ -2414,12 +2232,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "matrixfables-v1:w6-5:0",
    "capstone": false,
-   "date": "2027-02-06",
-   "serial": 48,
-   "puzzleVersion": 1
+   "date": "2027-01-23",
+   "serial": 45,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0049",
+   "id": "mx-d-0046",
    "template": "cap-shift-inverse",
    "concept": "mixed",
    "level": "capstone",
@@ -2442,12 +2260,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 9.9,
    "seed": "matrixfables-v1:w6-cap:0",
    "capstone": true,
-   "date": "2027-02-07",
-   "serial": 49,
-   "puzzleVersion": 3
+   "date": "2027-01-24",
+   "serial": 46,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0050",
+   "id": "mx-d-0047",
    "template": "prod-shape",
    "concept": "products",
    "level": 1,
@@ -2470,12 +2288,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 2.9,
    "seed": "matrixfables-v1:w7-1:0",
    "capstone": false,
-   "date": "2027-02-08",
-   "serial": 50,
-   "puzzleVersion": 1
+   "date": "2027-01-25",
+   "serial": 47,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0051",
+   "id": "mx-d-0048",
    "template": "det-singular",
    "concept": "determinants",
    "level": 1,
@@ -2540,12 +2358,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 3.4,
    "seed": "matrixfables-v1:w7-0:0",
    "capstone": false,
-   "date": "2027-02-09",
-   "serial": 51,
-   "puzzleVersion": 1
+   "date": "2027-01-26",
+   "serial": 48,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0052",
+   "id": "mx-d-0049",
    "template": "inv-diagonal",
    "concept": "inverses",
    "level": 2,
@@ -2660,12 +2478,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 5.1,
    "seed": "matrixfables-v1:w7-2:0",
    "capstone": false,
-   "date": "2027-02-10",
-   "serial": 52,
-   "puzzleVersion": 1
+   "date": "2027-01-27",
+   "serial": 49,
+   "puzzleVersion": 4
   },
   {
-   "id": "mx-d-0053",
+   "id": "mx-d-0050",
    "template": "rank-nullity",
    "concept": "rank",
    "level": 2,
@@ -2688,12 +2506,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 6.2,
    "seed": "matrixfables-v1:w7-3:0",
    "capstone": false,
-   "date": "2027-02-11",
-   "serial": 53,
+   "date": "2027-01-28",
+   "serial": 50,
    "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0054",
+   "id": "mx-d-0051",
    "template": "prod-square",
    "concept": "products",
    "level": 3,
@@ -2786,12 +2604,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "matrixfables-v1:w7-4:0",
    "capstone": false,
-   "date": "2027-02-12",
-   "serial": 54,
-   "puzzleVersion": 1
+   "date": "2027-01-29",
+   "serial": 51,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0055",
+   "id": "mx-d-0052",
    "template": "inv-2x2",
    "concept": "inverses",
    "level": 3,
@@ -2871,12 +2689,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "matrixfables-v1:w7-5:0",
    "capstone": false,
-   "date": "2027-02-13",
-   "serial": 55,
-   "puzzleVersion": 1
+   "date": "2027-01-30",
+   "serial": 52,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0056",
+   "id": "mx-d-0053",
    "template": "cap-area-compose",
    "concept": "mixed",
    "level": "capstone",
@@ -2927,12 +2745,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 9.9,
    "seed": "matrixfables-v1:w7-cap:1",
    "capstone": true,
-   "date": "2027-02-14",
-   "serial": 56,
-   "puzzleVersion": 1
+   "date": "2027-01-31",
+   "serial": 53,
+   "puzzleVersion": 3
   },
   {
-   "id": "mx-d-0057",
+   "id": "mx-d-0054",
    "template": "rank-2x2",
    "concept": "rank",
    "level": 1,
@@ -2970,12 +2788,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 2.9,
    "seed": "matrixfables-v1:w8-0:1",
    "capstone": false,
-   "date": "2027-02-15",
-   "serial": 57,
-   "puzzleVersion": 1
+   "date": "2027-02-01",
+   "serial": 54,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0058",
+   "id": "mx-d-0055",
    "template": "inv-scalar",
    "concept": "inverses",
    "level": 1,
@@ -3090,12 +2908,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 3.1,
    "seed": "matrixfables-v1:w8-1:0",
    "capstone": false,
-   "date": "2027-02-16",
-   "serial": 58,
-   "puzzleVersion": 1
+   "date": "2027-02-02",
+   "serial": 55,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0059",
+   "id": "mx-d-0056",
    "template": "det-triangular",
    "concept": "determinants",
    "level": 2,
@@ -3140,12 +2958,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 5.1,
    "seed": "matrixfables-v1:w8-2:0",
    "capstone": false,
-   "date": "2027-02-17",
-   "serial": 59,
-   "puzzleVersion": 1
+   "date": "2027-02-03",
+   "serial": 56,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0060",
+   "id": "mx-d-0057",
    "template": "sys-solve",
    "concept": "systems",
    "level": 2,
@@ -3168,12 +2986,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 5.4,
    "seed": "matrixfables-v1:w8-3:1",
    "capstone": false,
-   "date": "2027-02-18",
-   "serial": 60,
-   "puzzleVersion": 1
+   "date": "2027-02-04",
+   "serial": 57,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0061",
+   "id": "mx-d-0058",
    "template": "det-scale",
    "concept": "determinants",
    "level": 3,
@@ -3196,12 +3014,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.4,
    "seed": "matrixfables-v1:w8-4:0",
    "capstone": false,
-   "date": "2027-02-19",
-   "serial": 61,
-   "puzzleVersion": 1
+   "date": "2027-02-05",
+   "serial": 58,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0062",
+   "id": "mx-d-0059",
    "template": "rank-wide",
    "concept": "rank",
    "level": 3,
@@ -3243,12 +3061,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 8.3,
    "seed": "matrixfables-v1:w8-5:3",
    "capstone": false,
-   "date": "2027-02-20",
-   "serial": 62,
-   "puzzleVersion": 1
+   "date": "2027-02-06",
+   "serial": 59,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0063",
+   "id": "mx-d-0060",
    "template": "cap-free-vars",
    "concept": "mixed",
    "level": "capstone",
@@ -3296,12 +3114,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 10.8,
    "seed": "matrixfables-v1:w8-cap:0",
    "capstone": true,
-   "date": "2027-02-21",
-   "serial": 63,
+   "date": "2027-02-07",
+   "serial": 60,
    "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0064",
+   "id": "mx-d-0061",
    "template": "sys-count",
    "concept": "systems",
    "level": 1,
@@ -3324,12 +3142,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 3.4,
    "seed": "matrixfables-v1:w9-0:0",
    "capstone": false,
-   "date": "2027-02-22",
-   "serial": 64,
-   "puzzleVersion": 1
+   "date": "2027-02-08",
+   "serial": 61,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0065",
+   "id": "mx-d-0062",
    "template": "eig-vector",
    "concept": "eigen",
    "level": 1,
@@ -3378,12 +3196,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 3.4,
    "seed": "matrixfables-v1:w9-1:6",
    "capstone": false,
-   "date": "2027-02-23",
-   "serial": 65,
-   "puzzleVersion": 1
+   "date": "2027-02-09",
+   "serial": 62,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0066",
+   "id": "mx-d-0063",
    "template": "inv-solve",
    "concept": "inverses",
    "level": 2,
@@ -3445,12 +3263,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 5.4,
    "seed": "matrixfables-v1:w9-2:1",
    "capstone": false,
-   "date": "2027-02-24",
-   "serial": 66,
-   "puzzleVersion": 1
+   "date": "2027-02-10",
+   "serial": 63,
+   "puzzleVersion": 3
   },
   {
-   "id": "mx-d-0067",
+   "id": "mx-d-0064",
    "template": "prod-ab-ba",
    "concept": "products",
    "level": 2,
@@ -3543,12 +3361,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 5.4,
    "seed": "matrixfables-v1:w9-3:0",
    "capstone": false,
-   "date": "2027-02-25",
-   "serial": 67,
-   "puzzleVersion": 1
+   "date": "2027-02-11",
+   "serial": 64,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0068",
+   "id": "mx-d-0065",
    "template": "inv-product",
    "concept": "inverses",
    "level": 3,
@@ -3641,12 +3459,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "matrixfables-v1:w9-5:0",
    "capstone": false,
-   "date": "2027-02-26",
-   "serial": 68,
-   "puzzleVersion": 1
+   "date": "2027-02-12",
+   "serial": 65,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0069",
+   "id": "mx-d-0066",
    "template": "det-3x3",
    "concept": "determinants",
    "level": 3,
@@ -3691,12 +3509,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 8.1,
    "seed": "matrixfables-v1:w9-4:0",
    "capstone": false,
-   "date": "2027-02-27",
-   "serial": 69,
-   "puzzleVersion": 1
+   "date": "2027-02-13",
+   "serial": 66,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0070",
+   "id": "mx-d-0067",
    "template": "cap-trace-det",
    "concept": "mixed",
    "level": "capstone",
@@ -3719,12 +3537,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 9.9,
    "seed": "matrixfables-v1:w9-cap:0",
    "capstone": true,
-   "date": "2027-02-28",
-   "serial": 70,
-   "puzzleVersion": 1
+   "date": "2027-02-14",
+   "serial": 67,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0071",
+   "id": "mx-d-0068",
    "template": "tr-column",
    "concept": "transformations",
    "level": 1,
@@ -3762,12 +3580,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 2.9,
    "seed": "matrixfables-v1:w10-0:0",
    "capstone": false,
-   "date": "2027-03-01",
-   "serial": 71,
-   "puzzleVersion": 1
+   "date": "2027-02-15",
+   "serial": 68,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0072",
+   "id": "mx-d-0069",
    "template": "prod-mat-vec",
    "concept": "products",
    "level": 1,
@@ -3816,12 +3634,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 2.9,
    "seed": "matrixfables-v1:w10-1:1",
    "capstone": false,
-   "date": "2027-03-02",
-   "serial": 72,
-   "puzzleVersion": 1
+   "date": "2027-02-16",
+   "serial": 69,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0073",
+   "id": "mx-d-0070",
    "template": "det-product",
    "concept": "determinants",
    "level": 2,
@@ -3844,12 +3662,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 4.9,
    "seed": "matrixfables-v1:w10-2:0",
    "capstone": false,
-   "date": "2027-03-03",
-   "serial": 73,
-   "puzzleVersion": 1
+   "date": "2027-02-17",
+   "serial": 70,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0074",
+   "id": "mx-d-0071",
    "template": "sys-three",
    "concept": "systems",
    "level": 2,
@@ -3872,12 +3690,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 6.1,
    "seed": "matrixfables-v1:w10-3:0",
    "capstone": false,
-   "date": "2027-03-04",
-   "serial": 74,
-   "puzzleVersion": 1
+   "date": "2027-02-18",
+   "serial": 71,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0075",
+   "id": "mx-d-0072",
    "template": "eig-2x2",
    "concept": "eigen",
    "level": 3,
@@ -3915,12 +3733,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "matrixfables-v1:w10-4:2",
    "capstone": false,
-   "date": "2027-03-05",
-   "serial": 75,
-   "puzzleVersion": 1
+   "date": "2027-02-19",
+   "serial": 72,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0076",
+   "id": "mx-d-0073",
    "template": "sys-param",
    "concept": "systems",
    "level": 3,
@@ -3943,12 +3761,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "matrixfables-v1:w10-5:0",
    "capstone": false,
-   "date": "2027-03-06",
-   "serial": 76,
-   "puzzleVersion": 1
+   "date": "2027-02-20",
+   "serial": 73,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0077",
+   "id": "mx-d-0074",
    "template": "cap-det-combo",
    "concept": "mixed",
    "level": "capstone",
@@ -3971,12 +3789,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 10.1,
    "seed": "matrixfables-v1:w10-cap:0",
    "capstone": true,
-   "date": "2027-03-07",
-   "serial": 77,
-   "puzzleVersion": 1
+   "date": "2027-02-21",
+   "serial": 74,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0078",
+   "id": "mx-d-0075",
    "template": "tr-recognize",
    "concept": "transformations",
    "level": 1,
@@ -4041,12 +3859,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 2.9,
    "seed": "matrixfables-v1:w11-0:0",
    "capstone": false,
-   "date": "2027-03-08",
-   "serial": 78,
-   "puzzleVersion": 1
+   "date": "2027-02-22",
+   "serial": 75,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0079",
+   "id": "mx-d-0076",
    "template": "prod-entry",
    "concept": "products",
    "level": 1,
@@ -4111,12 +3929,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 3.1,
    "seed": "matrixfables-v1:w11-1:1",
    "capstone": false,
-   "date": "2027-03-09",
-   "serial": 79,
-   "puzzleVersion": 1
+   "date": "2027-02-23",
+   "serial": 76,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0080",
+   "id": "mx-d-0077",
    "template": "eig-triangular",
    "concept": "eigen",
    "level": 2,
@@ -4154,12 +3972,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 4.9,
    "seed": "matrixfables-v1:w11-3:0",
    "capstone": false,
-   "date": "2027-03-10",
-   "serial": 80,
-   "puzzleVersion": 1
+   "date": "2027-02-24",
+   "serial": 77,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0081",
+   "id": "mx-d-0078",
    "template": "rank-3x3",
    "concept": "rank",
    "level": 2,
@@ -4204,12 +4022,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 5.6,
    "seed": "matrixfables-v1:w11-2:0",
    "capstone": false,
-   "date": "2027-03-11",
-   "serial": 81,
-   "puzzleVersion": 1
+   "date": "2027-02-25",
+   "serial": 78,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0082",
+   "id": "mx-d-0079",
    "template": "eig-transform",
    "concept": "eigen",
    "level": 3,
@@ -4232,12 +4050,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.4,
    "seed": "matrixfables-v1:w11-4:0",
    "capstone": false,
-   "date": "2027-03-12",
-   "serial": 82,
-   "puzzleVersion": 1
+   "date": "2027-02-26",
+   "serial": 79,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0083",
+   "id": "mx-d-0080",
    "template": "tr-compose",
    "concept": "transformations",
    "level": 3,
@@ -4302,12 +4120,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "matrixfables-v1:w11-5:0",
    "capstone": false,
-   "date": "2027-03-13",
-   "serial": 83,
-   "puzzleVersion": 1
+   "date": "2027-02-27",
+   "serial": 80,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0084",
+   "id": "mx-d-0081",
    "template": "cap-shift-inverse",
    "concept": "mixed",
    "level": "capstone",
@@ -4330,12 +4148,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 9.9,
    "seed": "matrixfables-v1:w11-cap:2",
    "capstone": true,
-   "date": "2027-03-14",
-   "serial": 84,
-   "puzzleVersion": 3
+   "date": "2027-02-28",
+   "serial": 81,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0085",
+   "id": "mx-d-0082",
    "template": "det-2x2",
    "concept": "determinants",
    "level": 1,
@@ -4373,12 +4191,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 2.9,
    "seed": "matrixfables-v1:w12-0:1",
    "capstone": false,
-   "date": "2027-03-15",
-   "serial": 85,
-   "puzzleVersion": 1
+   "date": "2027-03-01",
+   "serial": 82,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0086",
+   "id": "mx-d-0083",
    "template": "prod-shape",
    "concept": "products",
    "level": 1,
@@ -4401,12 +4219,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 2.9,
    "seed": "matrixfables-v1:w12-1:0",
    "capstone": false,
-   "date": "2027-03-16",
-   "serial": 86,
-   "puzzleVersion": 1
+   "date": "2027-03-02",
+   "serial": 83,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0087",
+   "id": "mx-d-0084",
    "template": "eig-det-trace",
    "concept": "eigen",
    "level": 2,
@@ -4429,12 +4247,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 5.1,
    "seed": "matrixfables-v1:w12-2:0",
    "capstone": false,
-   "date": "2027-03-17",
-   "serial": 87,
-   "puzzleVersion": 1
+   "date": "2027-03-03",
+   "serial": 84,
+   "puzzleVersion": 4
   },
   {
-   "id": "mx-d-0088",
+   "id": "mx-d-0085",
    "template": "tr-area",
    "concept": "transformations",
    "level": 2,
@@ -4472,12 +4290,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 5.4,
    "seed": "matrixfables-v1:w12-3:0",
    "capstone": false,
-   "date": "2027-03-18",
-   "serial": 88,
-   "puzzleVersion": 1
+   "date": "2027-03-04",
+   "serial": 85,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0089",
+   "id": "mx-d-0086",
    "template": "inv-2x2",
    "concept": "inverses",
    "level": 3,
@@ -4557,12 +4375,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "matrixfables-v1:w12-4:0",
    "capstone": false,
-   "date": "2027-03-19",
-   "serial": 89,
-   "puzzleVersion": 1
+   "date": "2027-03-05",
+   "serial": 86,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0090",
+   "id": "mx-d-0087",
    "template": "prod-square",
    "concept": "products",
    "level": 3,
@@ -4655,12 +4473,12 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 7.9,
    "seed": "matrixfables-v1:w12-5:0",
    "capstone": false,
-   "date": "2027-03-20",
-   "serial": 90,
-   "puzzleVersion": 1
+   "date": "2027-03-06",
+   "serial": 87,
+   "puzzleVersion": 2
   },
   {
-   "id": "mx-d-0091",
+   "id": "mx-d-0088",
    "template": "cap-area-compose",
    "concept": "mixed",
    "level": "capstone",
@@ -4711,9 +4529,9 @@ window.MATRIXFABLES_BANK = {
    "difficulty": 9.9,
    "seed": "matrixfables-v1:w12-cap:0",
    "capstone": true,
-   "date": "2027-03-21",
-   "serial": 91,
-   "puzzleVersion": 1
+   "date": "2027-03-07",
+   "serial": 88,
+   "puzzleVersion": 2
   }
  ],
  "unlimited": [

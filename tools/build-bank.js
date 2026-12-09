@@ -19,7 +19,8 @@ const { join } = require('node:path');
 const Fables = require('../fables-core/fables.js');
 
 const SEED = 'matrixfables-v1';
-const FIRST_MONDAY = '2026-12-21'; // the Monday after the game goes live
+const FIRST_MONDAY = '2026-12-07'; // the Monday of the launch week; the weekly ramp is laid out from here
+const LAUNCH_DAY = '2026-12-10'; // the first daily puzzle (Mike moved it up from 2026-12-21); never change it once played
 const WEEKS = 13;
 const REPEAT_AFTER_WEEKS = 4;
 const WEEK_LEVELS = [1, 1, 2, 2, 3, 3];
@@ -93,7 +94,8 @@ function build() {
   weeks.forEach((wk, w) => {
     const made = puzzles.slice(w * 7, w * 7 + 7).map(clean);
     const week = made.map((p, i) => (i === 6 ? { ...p, capstone: true, level: 'capstone' } : { ...p, capstone: false }));
-    daily.push(...Fables.planWeek(week, Fables.addDays(FIRST_MONDAY, 7 * w)));
+    daily.push(...Fables.planWeek(week, Fables.addDays(FIRST_MONDAY, 7 * w))
+      .filter((p) => Fables.dayNumber(p.date) >= Fables.dayNumber(LAUNCH_DAY)));
   });
   // Unlimited: by concept, then easiest first, so "next" climbs gently. Capstones are "mixed", level 3.
   const unlimited = puzzles.slice(dailyCount).map(clean).map((p) => (p.level === 4 ? { ...p, level: 3 } : p));
@@ -101,7 +103,7 @@ function build() {
 
   const number = (list, prefix) => Fables.assignSerials(list).map((p) => ({ id: `${prefix}-${String(p.serial).padStart(4, '0')}`, ...p }));
   const bank = {
-    game: 'MatrixFables', seed: SEED, generator: 'build-bank.js v1', firstDay: FIRST_MONDAY,
+    game: 'MatrixFables', seed: SEED, generator: 'build-bank.js v1', firstDay: LAUNCH_DAY,
     daily: number(daily, 'mx-d'), unlimited: number(unlimited, 'mx-u'),
   };
   // Puzzle versions: compared with the bank being replaced, a puzzle whose content changed goes up one.
@@ -121,7 +123,7 @@ function committedBank() {
   }
 }
 
-module.exports = { build, check, TEMPLATES, FIRST_MONDAY, WEEKS };
+module.exports = { build, check, TEMPLATES, FIRST_MONDAY, LAUNCH_DAY, WEEKS };
 
 if (require.main === module) {
   const { bank, rejected } = build();
