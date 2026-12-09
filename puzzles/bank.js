@@ -4532,6 +4532,188 @@ window.MATRIXFABLES_BANK = {
    "date": "2027-03-07",
    "serial": 88,
    "puzzleVersion": 2
+  },
+  {
+   "id": "mx-d-0089",
+   "template": "inv-diagonal",
+   "concept": "inverses",
+   "level": 2,
+   "title": "Inverse of a diagonal matrix",
+   "prompt": "What is A⁻¹?",
+   "choices": [
+    "[1/4, 0; 0, 1/2]",
+    "[4, 0; 0, 2]",
+    "[1/2, 0; 0, 1/4]",
+    "[−2, 0; 0, −4]"
+   ],
+   "answer": 2,
+   "explanation": "A diagonal matrix inverts entry by entry: each diagonal entry becomes its reciprocal. Check: the product is the identity. [1/4, 0; 0, 1/2]: took reciprocals but put them in the wrong places. [4, 0; 0, 2]: reversed the diagonal entries. [−2, 0; 0, −4]: negated, which is the additive inverse.",
+   "moral": "Inverse means \"undo\": AA⁻¹ = I.",
+   "matrices": [
+    {
+     "name": "A",
+     "rows": [
+      [
+       "2",
+       "0"
+      ],
+      [
+       "0",
+       "4"
+      ]
+     ]
+    }
+   ],
+   "grids": [
+    [
+     [
+      "1/4",
+      "0"
+     ],
+     [
+      "0",
+      "1/2"
+     ]
+    ],
+    [
+     [
+      "4",
+      "0"
+     ],
+     [
+      "0",
+      "2"
+     ]
+    ],
+    [
+     [
+      "1/2",
+      "0"
+     ],
+     [
+      "0",
+      "1/4"
+     ]
+    ],
+    [
+     [
+      "−2",
+      "0"
+     ],
+     [
+      "0",
+      "−4"
+     ]
+    ]
+   ],
+   "difficultyInputs": {
+    "level": 2,
+    "steps": 1,
+    "size": 2
+   },
+   "difficulty": 4.9,
+   "seed": "matrixfables-v1:w0-3:0",
+   "capstone": false,
+   "date": "2027-03-10",
+   "serial": 89,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "mx-d-0090",
+   "template": "prod-mat-vec",
+   "concept": "products",
+   "level": 1,
+   "title": "Matrix times vector",
+   "prompt": "What is Av?",
+   "choices": [
+    "(0, 6)",
+    "(0, 7)",
+    "(−3, 6)",
+    "(0, 0)"
+   ],
+   "answer": 1,
+   "explanation": "Each entry is a row of A times v: 0·(−1) + 0·3 = 0 and (−1)·(−1) + 2·3 = 7. (0, 6): used only the diagonal entries. (−3, 6): went down the columns instead of across the rows. (0, 0): returned the first row.",
+   "moral": "Matrix times vector: each row against the vector.",
+   "matrices": [
+    {
+     "name": "A",
+     "rows": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "−1",
+       "2"
+      ]
+     ]
+    },
+    {
+     "name": "v",
+     "rows": [
+      [
+       "−1"
+      ],
+      [
+       "3"
+      ]
+     ]
+    }
+   ],
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 1,
+    "size": 2
+   },
+   "difficulty": 2.9,
+   "seed": "matrixfables-v1:w0-0:0",
+   "capstone": false,
+   "date": "2027-03-22",
+   "serial": 90,
+   "puzzleVersion": 1
+  },
+  {
+   "id": "mx-d-0091",
+   "template": "det-2x2",
+   "concept": "determinants",
+   "level": 1,
+   "title": "A 2 × 2 determinant",
+   "prompt": "What is det A?",
+   "choices": [
+    "−22",
+    "22",
+    "−10",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "ad − bc = 5·(−2) − 6·2 = −22. 22: subtracted the wrong way: bc − ad. −10: took only ad. 2: added ad + bc.",
+   "moral": "det [a b; c d] = ad − bc: the main diagonal minus the other one.",
+   "matrices": [
+    {
+     "name": "A",
+     "rows": [
+      [
+       "5",
+       "6"
+      ],
+      [
+       "2",
+       "−2"
+      ]
+     ]
+    }
+   ],
+   "difficultyInputs": {
+    "level": 1,
+    "steps": 1,
+    "size": 2
+   },
+   "difficulty": 2.9,
+   "seed": "matrixfables-v1:w0-1:0",
+   "capstone": false,
+   "date": "2027-04-06",
+   "serial": 91,
+   "puzzleVersion": 1
   }
  ],
  "unlimited": [

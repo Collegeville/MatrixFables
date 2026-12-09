@@ -20,9 +20,9 @@ test('the committed bank is exactly what the builder makes, every answer checked
   assert.deepEqual(committed, JSON.parse(JSON.stringify(build().bank)));
 });
 
-test('the bank passes the core checks, with 13 weeks less the three days before launch and at least 100 Unlimited', () => {
+test('the bank passes the core checks, with 13 weeks, the three days before launch held for later weeks, and at least 100 Unlimited', () => {
   assert.deepEqual(Fables.validateBank(committed), { ok: true, errors: [] });
-  assert.equal(committed.daily.length, 88);
+  assert.equal(committed.daily.length, 91, '13 weeks, the three pre-launch puzzles held');
   assert.equal(committed.daily[0].date, '2026-12-10', 'daily puzzles start on launch day, a Thursday');
   assert.equal(Fables.weekday(committed.daily[4].date), 1, 'the first full week starts on a Monday');
   assert.ok(committed.unlimited.length >= 100);
